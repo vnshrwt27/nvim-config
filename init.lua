@@ -1,0 +1,2 @@
+require("itzfranku")
+print("Hello")
